@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Language World</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Language World</h1>
+    <p>Изучай иностранные языки онлайн</p>
+</header>
+
+<nav>
+    <a href="#courses">Курсы</a>
+    <a href="#about">О нас</a>
+    <a href="#contact">Контакты</a>
+</nav>
+
+<section class="hero">
+    <h2>Открой новый язык сегодня!</h2>
+    <p>Английский, корейский, японский и другие языки.</p>
+    <button>Начать обучение</button>
+</section>
+
+<section id="courses">
+    <h2>Наши курсы</h2>
+
+    <div class="card">
+        <h3>Английский</h3>
+        <p>Для начинающих и продвинутых.</p>
+    </div>
+
+    <div class="card">
+        <h3>Корейский</h3>
+        <p>Изучайте язык и культуру Кореи.</p>
+    </div>
+
+    <div class="card">
+        <h3>Японский</h3>
+        <p>Уроки с нуля до среднего уровня.</p>
+    </div>
+</section>
+
+<section id="about">
+    <h2>О нас</h2>
+    <p>Мы помогаем студентам изучать иностранные языки онлайн.</p>
+</section>
+
+<footer id="contact">
+    <p>Email: info@languageworld.com</p>
+    <p>© 2026 Language World</p>
+</footer>
+
+</body>
+</html>
